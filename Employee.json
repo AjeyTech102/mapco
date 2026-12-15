@@ -1,0 +1,112 @@
+[
+  {
+    "EmployeeID": 101,
+    "EmployeeName": "Ajay Kumar",
+    "Age": 25,
+    "Gender": "Male",
+    "Department": "IT",
+    "Designation": "Python Developer",
+    "Salary": 35000,
+    "City": "Bangalore",
+    "JoiningYear": 2023
+  },
+  {
+    "EmployeeID": 102,
+    "EmployeeName": "Priya Sharma",
+    "Age": 28,
+    "Gender": "Female",
+    "Department": "HR",
+    "Designation": "HR Executive",
+    "Salary": 30000,
+    "City": "Mysore",
+    "JoiningYear": 2022
+  },
+  {
+    "EmployeeID": 103,
+    "EmployeeName": "Rahul Kumar",
+    "Age": 30,
+    "Gender": "Male",
+    "Department": "Finance",
+    "Designation": "Accountant",
+    "Salary": 42000,
+    "City": "Chennai",
+    "JoiningYear": 2021
+  },
+  {
+    "EmployeeID": 104,
+    "EmployeeName": "Sneha Reddy",
+    "Age": 26,
+    "Gender": "Female",
+    "Department": "IT",
+    "Designation": "Data Analyst",
+    "Salary": 40000,
+    "City": "Bangalore",
+    "JoiningYear": 2024
+  },
+  {
+    "EmployeeID": 105,
+    "EmployeeName": "Manoj Kumar",
+    "Age": 32,
+    "Gender": "Male",
+    "Department": "Sales",
+    "Designation": "Sales Manager",
+    "Salary": 50000,
+    "City": "Hyderabad",
+    "JoiningYear": 2020
+  },
+  {
+    "EmployeeID": 106,
+    "EmployeeName": "Divya Rao",
+    "Age": 27,
+    "Gender": "Female",
+    "Department": "Marketing",
+    "Designation": "Marketing Executive",
+    "Salary": 32000,
+    "City": "Mysore",
+    "JoiningYear": 2023
+  },
+  {
+    "EmployeeID": 107,
+    "EmployeeName": "Kiran Patel",
+    "Age": 29,
+    "Gender": "Male",
+    "Department": "IT",
+    "Designation": "Cloud Engineer",
+    "Salary": 55000,
+    "City": "Bangalore",
+    "JoiningYear": 2022
+  },
+  {
+    "EmployeeID": 108,
+    "EmployeeName": "Anjali Singh",
+    "Age": 24,
+    "Gender": "Female",
+    "Department": "HR",
+    "Designation": "HR Assistant",
+    "Salary": 25000,
+    "City": "Chennai",
+    "JoiningYear": 2024
+  },
+  {
+    "EmployeeID": 109,
+    "EmployeeName": "Vikram Rao",
+    "Age": 35,
+    "Gender": "Male",
+    "Department": "Finance",
+    "Designation": "Finance Manager",
+    "Salary": 65000,
+    "City": "Hyderabad",
+    "JoiningYear": 2019
+  },
+  {
+    "EmployeeID": 110,
+    "EmployeeName": "Neha Sharma",
+    "Age": 28,
+    "Gender": "Female",
+    "Department": "Sales",
+    "Designation": "Sales Executive",
+    "Salary": 38000,
+    "City": "Bangalore",
+    "JoiningYear": 2022
+  }
+]
